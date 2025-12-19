@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Product Page Clone</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ---------------- AMAZON HEADER ---------------- -->
+<header class="amazon-header">
+    <div class="header-left">
+        <div class="logo">amazon</div>
+    </div>
+    <div class="header-center">
+        <input type="text" placeholder="Search Amazon.in" class="search-bar">
+        <button class="search-btn">🔍</button>
+    </div>
+    <div class="header-right">
+        <span>Hello, sign in</span>
+    </div>
+</header>
+
+<!-- ---------------- MAIN PRODUCT SECTION ---------------- -->
+<div class="product-container">
+
+    <!-- LEFT COLUMN (IMAGES + THUMBNAILS + SLIDER) -->
+    <div class="left-column">
+
+        <div class="main-img-box">
+            <img id="main-img" src="p1.jpg" class="main-img" />
+        </div>
+
+        <div class="thumbnail-row">
+            <img src="p1.jpg" class="thumb" onclick="changeImage('images/p1.jpg')">
+            <img src="p2.jpg" class="thumb" onclick="changeImage('images/p2.jpg')">
+            <img src="p3.jpg" class="thumb" onclick="changeImage('images/p3.jpg')">
+            <img src="p4.jpg" class="thumb" onclick="changeImage('images/p4.jpg')">
+        </div>
+
+    </div>
+
+
+    <!-- ---------------- MIDDLE COLUMN (DETAILS) ---------------- -->
+    <div class="middle-column">
+
+        <h1 class="title">Apple iPhone 15 (128GB) – Blue</h1>
+
+        <div class="rating-box">
+            ⭐⭐⭐⭐⭐ <span class="rating-count">4.6 • 25,312 ratings</span>
+        </div>
+
+        <hr class="divider">
+
+        <h3>About this item</h3>
+        <ul class="about-list">
+            <li>48MP Ultra HD main camera with advanced computational photography</li>
+            <li>A16 Bionic chip for lightning-fast performance</li>
+            <li>Dynamic Island — A new way to interact with alerts and activities</li>
+            <li>6.1-inch Super Retina XDR display</li>
+            <li>USB-C charging port</li>
+            <li>All-day battery life for longer use</li>
+            <li>IP68 water and dust resistance</li>
+        </ul>
+
+        <h3>Short Description</h3>
+        <p>
+            The iPhone 15 comes with a new advanced camera system, stunning design, powerful  
+            A16 Bionic chipset, and improved low-light photography. The device introduces  
+            Dynamic Island, making it easier to view notifications and live activities.
+        </p>
+    </div>
+
+
+
+    <!-- ---------------- RIGHT COLUMN (BUY BOX) ---------------- -->
+    <div class="right-column">
+
+        <div class="buy-box">
+            <p class="price">₹72,999 <span class="old-price">₹79,900</span></p>
+            <p class="save">You Save: ₹6,901 (9%)</p>
+
+            <p class="delivery">FREE Delivery Tomorrow</p>
+
+            <button class="add-cart">Add to Cart</button>
+            <button class="buy-now">Buy Now</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ---------------- FULL DESCRIPTION SECTION ---------------- -->
+<div class="full-description-box">
+
+    <h2>Product Description</h2>
+
+    <p>
+        The iPhone 15 features a fresh new design with a color-infused back glass and  
+        aerospace-grade aluminum frame. Powered by the A16 Bionic chip, it delivers  
+        exceptional performance for gaming, photography, and multitasking.
+    </p>
+
+    <p>
+        The 48MP Main camera takes incredibly detailed photos. With computational  
+        photography, every shot looks sharp, vibrant, and professional. Night mode  
+        has also improved, producing brighter and cleaner low-light images.
+    </p>
+
+    <h3>More Features</h3>
+    <ul>
+        <li>Crash Detection and Emergency SOS via satellite</li>
+        <li>Advanced portrait mode with depth control</li>
+        <li>Smart HDR for lifelike photos</li>
+        <li>Energy-efficient battery performance</li>
+        <li>Super-fast 5G connectivity</li>
+    </ul>
+
+</div>
+
+
+<!-- ---------------- TECHNICAL DETAILS TABLE ---------------- -->
+<div class="tech-details-box">
+    <h2>Technical Details</h2>
+
+    <table>
+        <tr><td>Brand</td><td>Apple</td></tr>
+        <tr><td>Model</td><td>iPhone 15</td></tr>
+        <tr><td>Storage</td><td>128GB</td></tr>
+        <tr><td>Camera</td><td>48MP + 12MP</td></tr>
+        <tr><td>Battery</td><td>All-day battery</td></tr>
+        <tr><td>Water Resistance</td><td>IP68</td></tr>
+        <tr><td>OS</td><td>iOS 17</td></tr>
+    </table>
+</div>
+
+
+<!-- ---------------- CUSTOMER REVIEWS ---------------- -->
+<div class="reviews-box">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review">
+        <h3>⭐ 5/5 — Amazing Upgrade!</h3>
+        <p>The camera quality is unbelievable. Portrait mode is superb and Dynamic Island is actually useful.</p>
+    </div>
+
+    <div class="review">
+        <h3>⭐ 4/5 — Great phone, battery could be better</h3>
+        <p>The phone is very smooth and fast. Battery lasts a day but not 1.5–2 days like some Android phones.</p>
+    </div>
+
+    <div class="review">
+        <h3>⭐ 5/5 — Worth Every Rupee</h3>
+        <p>The display is crisp, the colors are vibrant, and overall it feels premium.</p>
+    </div>
+
+    <div class="review">
+        <h3>⭐ 4.5/5 — Good but overpriced</h3>
+        <p>Excellent performance but price is high in India. Still a great experience.</p>
+    </div>
+
+</div>
+
+
+<!-- ---------------- FAQ SECTION ---------------- -->
+<div class="faq-box">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+        <h3>Q: Does it come with a charger?</h3>
+        <p>No, Apple does not include a charger in the box.</p>
+    </div>
+
+    <div class="faq">
+        <h3>Q: Is the iPhone 15 dual SIM?</h3>
+        <p>Yes. It supports one physical SIM + one eSIM.</p>
+    </div>
+
+    <div class="faq">
+        <h3>Q: Does it support 5G?</h3>
+        <p>Yes, it supports super-fast 5G connectivity.</p>
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+

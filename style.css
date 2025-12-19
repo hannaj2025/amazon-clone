@@ -1,0 +1,223 @@
+/* -------------------- GLOBAL -------------------- */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+/* -------------------- AMAZON HEADER -------------------- */
+
+.amazon-header {
+    background: #131921;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff9900;
+    text-transform: lowercase;
+}
+
+.header-center {
+    display: flex;
+    width: 50%;
+}
+
+.search-bar {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.search-btn {
+    padding: 11px 18px;
+    background: #febd69;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+/* -------------------- MAIN PRODUCT SECTION -------------------- */
+
+.product-container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* LEFT COLUMN (images) */
+.left-column {
+    width: 30%;
+}
+
+.main-img-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.main-img {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+}
+
+/* Thumbnails */
+.thumbnail-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumb {
+    width: 70px;
+    height: 70px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+.thumb:hover {
+    border-color: orange;
+}
+
+/* -------------------- MIDDLE COLUMN -------------------- */
+
+.middle-column {
+    width: 40%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 26px;
+}
+
+.rating-box {
+    margin-top: 10px;
+}
+
+.about-list li {
+    margin-bottom: 8px;
+}
+
+.divider {
+    margin: 15px 0;
+}
+
+/* -------------------- RIGHT COLUMN (buy box) -------------------- */
+
+.right-column {
+    width: 23%;
+}
+
+.buy-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.price {
+    font-size: 28px;
+    color: #b12704;
+}
+
+.old-price {
+    text-decoration: line-through;
+    font-size: 16px;
+    color: gray;
+    margin-left: 10px;
+}
+
+.save {
+    color: green;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.delivery {
+    margin-top: 15px;
+}
+
+.add-cart, .buy-now {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-cart {
+    background: #ffd814;
+}
+
+.buy-now {
+    background: #ffa41c;
+}
+
+/* -------------------- FULL DESCRIPTION SECTION -------------------- */
+
+.full-description-box,
+.tech-details-box,
+.reviews-box,
+.faq-box {
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.full-description-box ul li {
+    margin-bottom: 8px;
+}
+
+/* -------------------- TABLE -------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* -------------------- REVIEWS -------------------- */
+
+.review {
+    background: #fafafa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #ffa41c;
+    border-radius: 5px;
+}
+
+/* -------------------- FAQ -------------------- */
+
+.faq {
+    background: #f7f7f7;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #4a90e2;
+}
+
+
+
